@@ -141,6 +141,7 @@ We will release the collection of the surveyed papers and actively maintain it t
 |   2025       |      Yang et al.                    |  DCASE 2025 Audio QA Challenge   | [Multi-Domain Audio Question Answering Toward Acoustic Content Reasoning in The DCASE 2025 Challenge](https://arxiv.org/abs/2505.07365)  |
 |   2025       |      Ahia et al.                    |  Preprint   | [BLAB: Brutally Long Audio Bench](https://arxiv.org/abs/2505.03054)  |
 |  2025 | Yang et al. | Preprint | [SpeechR: A Benchmark for Speech Reasoning in Large Audio-Language Models](https://arxiv.org/abs/2508.02018) |
+|  2025 | Xie et al. | Preprint | [Mini-Omni-Reasoner: Token-Level Thinking-in-Speaking in Large Speech Models](https://arxiv.org/abs/2508.15827) |
 
 
 
